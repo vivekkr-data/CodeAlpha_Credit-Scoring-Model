@@ -255,7 +255,6 @@ South German Credit. UCI Machine Learning Repository. DOI: `10.24432/C5X89F`.
 Replace this section before submission:
 
 ```text
-Name: YOUR NAME
-GitHub: https://github.com/YOUR_USERNAME
-LinkedIn: YOUR LINKEDIN URL
-```
+Name:Vivek Kumar
+GitHub: https://github.com/vivekkr-data
+LinkedIn:https://www.linkedin.com/in/vivek-kumar-66041b410
